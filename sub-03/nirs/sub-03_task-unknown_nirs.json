@@ -1,0 +1,18 @@
+{
+  "TaskName": "unknown",
+  "SamplingFrequency": 1.81,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 610.497,
+  "RecordingType": "continuous",
+  "SourceDetectorDistance_as_stored": 2.5,
+  "DPF": [
+    7.15,
+    5.98
+  ],
+  "SourceWavelengths_nm": [
+    760,
+    830
+  ]
+}
