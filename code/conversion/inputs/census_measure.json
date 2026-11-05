@@ -1,0 +1,250 @@
+{
+ "cid": "figshare_collection:5249930",
+ "code": "census-2026-11-04c",
+ "target_dir": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/figshare_collection/5249930",
+ "time": "2026-11-04T13:53:06Z",
+ "recordings": [
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub17.mat",
+   "size": 276725,
+   "n_samples": 1130,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 624.3093922651933,
+   "why": "array nirs_data.oxyData [1130, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub18.mat",
+   "size": 264800,
+   "n_samples": 1116,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 616.5745856353591,
+   "why": "array nirs_data.oxyData [1116, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub19.mat",
+   "size": 269235,
+   "n_samples": 1116,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 616.5745856353591,
+   "why": "array nirs_data.oxyData [1116, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub20.mat",
+   "size": 255197,
+   "n_samples": 1113,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 614.9171270718232,
+   "why": "array nirs_data.oxyData [1113, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub1.mat",
+   "size": 221845,
+   "n_samples": 1115,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 616.0220994475138,
+   "why": "array nirs_data.oxyData [1115, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub2.mat",
+   "size": 218889,
+   "n_samples": 1111,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 613.8121546961326,
+   "why": "array nirs_data.oxyData [1111, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub3.mat",
+   "size": 258041,
+   "n_samples": 1105,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 610.4972375690608,
+   "why": "array nirs_data.oxyData [1105, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub4.mat",
+   "size": 274439,
+   "n_samples": 1125,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 621.5469613259668,
+   "why": "array nirs_data.oxyData [1125, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub5.mat",
+   "size": 268374,
+   "n_samples": 1112,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 614.3646408839779,
+   "why": "array nirs_data.oxyData [1112, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub6.mat",
+   "size": 258591,
+   "n_samples": 1116,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 616.5745856353591,
+   "why": "array nirs_data.oxyData [1116, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub7.mat",
+   "size": 267759,
+   "n_samples": 1111,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 613.8121546961326,
+   "why": "array nirs_data.oxyData [1111, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub8.mat",
+   "size": 241192,
+   "n_samples": 1131,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 624.8618784530387,
+   "why": "array nirs_data.oxyData [1131, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub9.mat",
+   "size": 260968,
+   "n_samples": 1093,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 603.867403314917,
+   "why": "array nirs_data.oxyData [1093, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub10.mat",
+   "size": 268184,
+   "n_samples": 1112,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 614.3646408839779,
+   "why": "array nirs_data.oxyData [1112, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub11.mat",
+   "size": 257096,
+   "n_samples": 1109,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 612.7071823204419,
+   "why": "array nirs_data.oxyData [1109, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub12.mat",
+   "size": 267677,
+   "n_samples": 1114,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 615.4696132596684,
+   "why": "array nirs_data.oxyData [1114, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub13.mat",
+   "size": 270622,
+   "n_samples": 1133,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 625.9668508287292,
+   "why": "array nirs_data.oxyData [1133, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub14.mat",
+   "size": 270308,
+   "n_samples": 1124,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 620.9944751381215,
+   "why": "array nirs_data.oxyData [1124, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub15.mat",
+   "size": 269342,
+   "n_samples": 1120,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 618.7845303867404,
+   "why": "array nirs_data.oxyData [1120, 16] fs=1.81 (variable nirs_data.fs)"
+  },
+  {
+   "format": "generic:mat",
+   "path": "13486061/pone.0241578.s001.zip!Sub16.mat",
+   "size": 265635,
+   "n_samples": 1118,
+   "fs": 1.81,
+   "fs_src": "variable nirs_data.fs",
+   "n_series": 16,
+   "duration_s": 617.6795580110497,
+   "why": "array nirs_data.oxyData [1118, 16] fs=1.81 (variable nirs_data.fs)"
+  }
+ ],
+ "sidecars": [],
+ "participants": [],
+ "channels_tsv": [],
+ "events_types": {},
+ "errors": [],
+ "exts": {
+  "mat": 20,
+  "tif": 7,
+  "xls": 3
+ },
+ "n_files": 11,
+ "bytes": 13145387,
+ "n_entries": 30,
+ "bids_dirs": [],
+ "kind_counts": {
+  "generic": 23
+ },
+ "generic_derivative_skipped": 0,
+ "generic_candidates": 23,
+ "state": "measured",
+ "seconds": 1.0,
+ "_enrich_note": "fields names_sample/readme and per-recording meta (acquisition metadata) left out; not read by the converter"
+}

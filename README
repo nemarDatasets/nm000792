@@ -1,4 +1,4 @@
-# Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)
+# fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -53,3 +53,10 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 - Data item DOI 10.1371/journal.pone.0241578.s001 (figshare 13486061, CC BY 4.0) is the actual source file; the converter records the paper DOI as SourceDatasets..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/figshare_5249930/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 1 outlier recordings.
+- sourcedata/paper/10.1371_journal.pone.0241578.pdf: open-access PDF of the paper (CC-BY).
