@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who differed in fashion involvement. The recordings capture brain activation in response to three types of fashion visual merchandising. The data were converted to BIDS-NIRS (SNIRF) and hold hemoglobin concentration (HbO/HbR) channels. The goal was to examine consumer neural responses to visual merchandising from a neuroscientific perspective.",
+  "methods_description": "Brain activations were recorded with functional near-infrared spectroscopy (wavelengths 760 and 830 nm) while participants viewed three types of fashion visual merchandising. The released tables of hemoglobin concentrations were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Hyoung-Sukh Kim": {},
     "Jin-Hwa Lee": {
@@ -10,6 +15,28 @@
       "orcid": "0000-0002-8528-4457"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "consumer behavior"
+    },
+    {
+      "term": "visual merchandising"
+    },
+    {
+      "term": "fashion involvement"
+    },
+    {
+      "term": "hemoglobin concentration"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1371/journal.pone.0241578",
@@ -27,45 +54,27 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "7.68 MB (21 files)"
+    "22.24 MB (33 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tif",
+    ".tsv",
+    ".txt",
+    ".xls",
+    ".zip"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women, aged 20-39 and differing in fashion involvement, who viewed three types of fashion visual merchandising (VM). The study examines how consumers' prefrontal neural responses to VM types differ with fashion involvement. This copy is converted to BIDS-NIRS (SNIRF) and contains hemoglobin concentration (HbO/HbR) channels. The converted files contain no events (no stimulus timing) and no optode positions.",
-  "methods_description": "fNIRS recorded cortical hemoglobin concentration changes (wavelengths 760 and 830 nm) in 20 participants responding to three fashion visual merchandising types. Source NIRS-KIT-style MATLAB tables were converted to SNIRF 1.1 without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "visual merchandising"
-    },
-    {
-      "term": "fashion involvement"
-    },
-    {
-      "term": "consumer neuroscience"
-    },
-    {
-      "term": "hemoglobin concentration"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    }
-  ],
-  "source_hash": "6cdcd43bbed35eafead06fb017eb7d74a4c59f6eed62a2dfef7a45070a306268"
+  "source_hash": "b20c0be59a494169d9169f3e946c0e959838199dca92e3c20c7393723295a170"
 }
