@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who differed in fashion involvement. The recordings capture brain activation in response to three types of fashion visual merchandising. The data were converted to BIDS-NIRS (SNIRF) and hold hemoglobin concentration (HbO/HbR) channels. The goal was to examine consumer neural responses to visual merchandising from a neuroscientific perspective.",
-  "methods_description": "Brain activations were recorded with functional near-infrared spectroscopy (wavelengths 760 and 830 nm) while participants viewed three types of fashion visual merchandising. The released tables of hemoglobin concentrations were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). The study examined whether consumers' prefrontal neural responses differ by their level of fashion involvement. Data are provided as BIDS-NIRS (SNIRF) with oxygenated and deoxygenated hemoglobin concentration channels.",
+  "methods_description": "Recordings were acquired with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz using 16 channels over the frontal cortex, with wavelengths of 760 and 830 nm. Hemoglobin concentration tables were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,16 +25,16 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "consumer behavior"
-    },
-    {
       "term": "visual merchandising"
     },
     {
       "term": "fashion involvement"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "consumer neuroscience"
+    },
+    {
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -76,5 +76,5 @@
     ".xls",
     ".zip"
   ],
-  "source_hash": "b20c0be59a494169d9169f3e946c0e959838199dca92e3c20c7393723295a170"
+  "source_hash": "4be15119ee977750d46e3a969abe521582d7eca339558882b400f23c6314b13b"
 }
