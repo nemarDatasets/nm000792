@@ -1,0 +1,217 @@
+{
+ "nm": "nm000792",
+ "written_utc": "2026-11-08T16:54:00Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000792",
+  "branch": "main",
+  "sha": "a96d4bc9cfbe2cdb57e07ec99637058d85505c85",
+  "commit_date": "2026-11-05T19:23:19+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:24:38Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1371/journal.pone.0241578",
+  "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement?",
+  "source_kind": "deposit sourcedata/paper copy (PDF)",
+  "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable",
+  "indexed_text": "text/nm000792__0.txt",
+  "kind": "paper",
+  "first_author": "Hyoung Suk Kim",
+  "year": 2020,
+  "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
+  "plain_text": "text/nm000792.txt",
+  "meta": "text/nm000792.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects",
+    "deposit": "ReferencesAndLinks https://doi.org/10.1371/journal.pone.0241578; work id figshare_collection_5249930",
+    "quote": "The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types.",
+    "location": "page 12",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 12, paragraph 67 of text/nm000792__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "20 healthy women",
+    "deposit": "20 sub-* folders, 20 recordings",
+    "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s) participated in this experiment.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative)",
+    "deposit": "TaskName unknown",
+    "quote": "The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types.",
+    "location": "page 1",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 1, paragraph 1 of text/nm000792__0.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex",
+    "deposit": "1.81 Hz; 16 pairs; wavelengths 760/830 from the struct",
+    "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo",
+    "deposit": "Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo"
+   },
+   {
+    "what": "dates",
+    "paper": "PLOS ONE 2020",
+    "deposit": "Name '(Kim et al. 2020)'"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "DYNOT 232",
+    "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 1.81,
+    "file": "sub-01/nirs/sub-01_task-unknown_nirs.json (SamplingFrequency; 1 distinct value(s) over 20 sidecars)"
+   },
+   "paper": {
+    "value": 1.81,
+    "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 16,
+    "file": "sub-01/nirs/sub-01_task-unknown_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 16,
+    "quote": "16 channelprobeswere placedon the frontalcortexusing a multi-channelfNIRS",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "frontal cortex"
+    ],
+    "quote": "16 channelprobeswere placedon the frontalcortexusing a multi-channelfNIRS",
+    "location": "page 6",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 20,
+    "file": "sub-* folders (20); participants.tsv rows 20"
+   },
+   "paper": {
+    "value": 20,
+    "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s) participated in this experiment.",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     20,
+     39
+    ],
+    "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
+    "location": "page 5",
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+   },
+   "verdict": "fill",
+   "note": "healthy women aged 20-39"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "University Institutional Review Board, Pusan National University",
+   "quote": "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University.",
+   "location": "page 5",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of text/nm000792__0.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written consent from all subjects",
+   "quote": "Written consent was obtained from all subjects prior to starting.",
+   "location": "page 5",
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of text/nm000792__0.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)",
+  "parsed": {
+   "surname": "Kim",
+   "year": 2020
+  },
+  "document_first_author": "Hyoung Suk Kim",
+  "document_year": 2020,
+  "mismatches": []
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

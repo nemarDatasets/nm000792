@@ -60,3 +60,15 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 1 outlier recordings.
 - sourcedata/paper/10.1371_journal.pone.0241578.pdf: open-access PDF of the paper (CC-BY).
+
+## Paper and verification
+
+- Paper: Hyoung Suk Kim (first author) (2020). Is consumer neural response to visual merchandising types different depending on their fashion involvement?. PLoS ONE. https://doi.org/10.1371/journal.pone.0241578
+- Association with this dataset: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks http [...]; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
+- Checked against this deposit at commit a96d4bc9cfbe (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.1371_journal.pone.0241578.pdf, sourcedata/paper/10.1371_journal.pone.0241578.txt (CC-BY; see sourcedata/paper/LICENSE.txt).
+- Agrees (3): device.sampling_rate_hz (1.81); placement.n_channels (16); participants.n (20).
+- Filled in from the paper (2): ManufacturersModelName = DYNOT 232 in *_nirs.json (20 files) (doi:10.1371/journal.pone.0241578, page 6, paragraph 37); EthicsApprovals = The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University. in dataset_description.json (doi:10.1371/journal.pone.0241578, page 5, paragraph 32).
+- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (4): placement.regions (frontal cortex); participants.age_range (20, 39); participants.age_unit (years); participants.population (adults).
+- Disagrees (0): nothing.
+- Ethics (paper): "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University." (doi:10.1371/journal.pone.0241578, page 5, paragraph 32); consent: "Written consent was obtained from all subjects prior to starting.".
