@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). The study examined whether consumers' prefrontal neural responses differ by their level of fashion involvement. Data are provided as BIDS-NIRS (SNIRF) with oxygenated and deoxygenated hemoglobin concentration channels.",
-  "methods_description": "Recordings were acquired with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz using 16 channels over the frontal cortex, with wavelengths of 760 and 830 nm. Hemoglobin concentration tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "title": "fNIRS responses to fashion visual merchandising types by fashion involvement in healthy women (Kim et al. 2020)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39. They were recorded while viewing three types of fashion visual merchandising (fact-based, corrected-processing, creative), and participants differed in their fashion involvement. The study examines consumer neural responses to visual merchandising from a neuroscientific perspective. The data are converted to BIDS-NIRS (SNIRF) with hemoglobin concentration (HbO/HbR) channels over the frontal cortex.",
+  "methods_description": "Recordings used a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz with 16 channels over the frontal cortex, at wavelengths of 760 and 830 nm. Twenty healthy women (ten in their 20s, ten in their 30s) viewed three fashion visual merchandising types. Hemoglobin concentration tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,11 +20,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "visual merchandising"
     },
     {
@@ -34,7 +29,10 @@
       "term": "consumer neuroscience"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
+    },
+    {
+      "term": "hemoglobin"
     }
   ],
   "related_identifiers": [
@@ -76,5 +74,5 @@
     ".xls",
     ".zip"
   ],
-  "source_hash": "4be15119ee977750d46e3a969abe521582d7eca339558882b400f23c6314b13b"
+  "source_hash": "47f22bd4020c17f799303c926d3f4fa6f824dc14b991ead64b9ac4f7c22fc036"
 }
