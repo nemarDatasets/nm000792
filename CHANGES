@@ -1,3 +1,6 @@
+1.0.5
+  - README and sourcedata licence lines updated to match the source's stated licence (re-checked 2026-11-13)
+
 1.0.4
   - Name changed to "fNIRS responses to fashion visual merchandising types by fashion involvement in healthy women (Kim et al. 2020)" (was "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
