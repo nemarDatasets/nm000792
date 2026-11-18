@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS responses to fashion visual merchandising types by fashion involvement in healthy women (Kim et al. 2020)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39. They were recorded while viewing three types of fashion visual merchandising (fact-based, corrected-processing, creative), and participants differed in their fashion involvement. The study examines consumer neural responses to visual merchandising from a neuroscientific perspective. The data are converted to BIDS-NIRS (SNIRF) with hemoglobin concentration (HbO/HbR) channels over the frontal cortex.",
-  "methods_description": "Recordings used a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz with 16 channels over the frontal cortex, at wavelengths of 760 and 830 nm. Twenty healthy women (ten in their 20s, ten in their 30s) viewed three fashion visual merchandising types. Hemoglobin concentration tables were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 with differing levels of fashion involvement. Frontal cortex hemoglobin responses were recorded while participants viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). It supports neuroscientific investigation of consumer responses to visual merchandising. The data are a BIDS-NIRS (SNIRF) conversion of a public figshare release.",
+  "methods_description": "Recordings used a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz with 16 channels over the frontal cortex, at wavelengths of 760 and 830 nm. The released hemoglobin concentration tables (HbO, HbR, HbT) were converted to SNIRF 1.1 without filtering or resampling. Written consent was obtained and the study was approved by the Pusan National University institutional review board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,7 +32,9 @@
       "term": "frontal cortex"
     },
     {
-      "term": "hemoglobin"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -50,6 +52,11 @@
       "identifier": "https://nemar.org/dataset/nm000792",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0241578.s001",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -74,5 +81,5 @@
     ".xls",
     ".zip"
   ],
-  "source_hash": "47f22bd4020c17f799303c926d3f4fa6f824dc14b991ead64b9ac4f7c22fc036"
+  "source_hash": "052c7902ccd2fd9c192fd70330494f5fa7b5e20ae60649aebdbf257cfd5d432a"
 }
