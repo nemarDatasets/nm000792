@@ -27,5 +27,6 @@
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0241578).",
   "EthicsApprovals": [
     "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University."
-  ]
+  ],
+  "Version": "1.0.8"
 }
