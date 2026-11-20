@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
-  "title": "fNIRS responses to fashion visual merchandising types by fashion involvement in healthy women (Kim et al. 2020)",
-  "description": "This dataset contains continuous-wave fNIRS recordings from 20 healthy women aged 20-39 who differed in fashion involvement. They viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). Recordings from 16 frontal-cortex channels were acquired with a DYNOT 232 system. The data are converted to BIDS-NIRS (SNIRF) as hemoglobin concentration (HbO/HbR) time series. The converted files contain no events (the source structs have no stimulus timing) and no optode positions; source/detector indices are channel numbers rather than optode identities.",
-  "methods_description": "Frontal-cortex fNIRS was recorded with a DYNOT 232 continuous-wave system at 1.81 Hz using 16 channels and wavelengths of 760 and 830 nm. Participants viewed three fashion visual merchandising types. Written consent was obtained, and the study was approved by the Pusan National University Institutional Review Board.",
+  "pipeline_stage": "validated",
+  "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). It examines how neural responses over the frontal cortex differ with participants' level of fashion involvement. The data are a BIDS-NIRS (SNIRF) conversion of the public release accompanying Kim et al. (2020). The converted files contain hemoglobin (HbO/HbR) concentration data only; they carry no events (stimulus timing is not in the source files) and no optode positions.",
+  "methods_description": "Hemoglobin concentration (HbO/HbR) was recorded with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz using 16 channels over the frontal cortex, with wavelengths of 760 and 830 nm. Participants viewed three fashion visual merchandising types. Written consent was obtained and the study was approved by the Pusan National University Institutional Review Board.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,11 +20,6 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
       "term": "visual merchandising"
     },
     {
@@ -35,6 +30,11 @@
     },
     {
       "term": "frontal cortex"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -56,7 +56,7 @@
     {
       "identifier": "10.1371/journal.pone.0241578.s001",
       "identifier_type": "DOI",
-      "relation_type": "IsSupplementTo"
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -79,7 +79,8 @@
     ".tsv",
     ".txt",
     ".xls",
+    ".yml",
     ".zip"
   ],
-  "source_hash": "3aaa619312470f33c4fbf4ba6fd6e0a09799156a1671184af92886c63df54169"
+  "source_hash": "a5ced8b7292608d0af04b77dd0abb88f7c0135dfc7c640e4f2f3537e1382fe81"
 }
