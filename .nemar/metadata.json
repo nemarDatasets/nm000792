@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). It examines how neural responses over the frontal cortex differ with participants' level of fashion involvement. The data are a BIDS-NIRS (SNIRF) conversion of the public release accompanying Kim et al. (2020). The converted files contain hemoglobin (HbO/HbR) concentration data only; they carry no events (stimulus timing is not in the source files) and no optode positions.",
-  "methods_description": "Hemoglobin concentration (HbO/HbR) was recorded with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz using 16 channels over the frontal cortex, with wavelengths of 760 and 830 nm. Participants viewed three fashion visual merchandising types. Written consent was obtained and the study was approved by the Pusan National University Institutional Review Board.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). It was collected to examine whether frontal cortex hemodynamic responses to visual merchandising differ with the consumer's level of fashion involvement. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying Kim et al. (2020).",
+  "methods_description": "Hemodynamic responses were recorded over the frontal cortex with a DYNOT 232 continuous-wave fNIRS system (16 channels, 1.81 Hz sampling, wavelengths 760 and 830 nm) while participants viewed three fashion visual merchandising types. Oxy- and deoxy-hemoglobin concentration tables were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,7 @@
       "term": "frontal cortex"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -56,7 +54,7 @@
     {
       "identifier": "10.1371/journal.pone.0241578.s001",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -82,5 +80,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "a5ced8b7292608d0af04b77dd0abb88f7c0135dfc7c640e4f2f3537e1382fe81"
+  "source_hash": "353312077b4d3626fc491967db6f2f5cd98a32572cdd5122b83125d11bf51587"
 }
