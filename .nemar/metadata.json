@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains fNIRS recordings from 20 healthy women aged 20-39 who viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative). Frontal cortex hemodynamic responses (HbO and HbR concentration changes) were recorded with a 16-channel continuous-wave system to examine whether consumer neural responses differ by fashion involvement. The data are converted to BIDS-NIRS (SNIRF) from the public release accompanying Kim et al. 2020.",
-  "methods_description": "Hemodynamic responses were recorded with a DYNOT 232 continuous-wave fNIRS device at 1.81 Hz using 16 channels over the frontal cortex at wavelengths of 760 and 830 nm. HbO and HbR concentration changes were calculated with the modified Beer-Lambert law. Twenty healthy women viewed three fashion visual merchandising types.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women, aged 20 to 39, who viewed three types of fashion visual merchandising: fact-based, corrected-processing and creative. It was collected to examine whether consumers' prefrontal neural responses to visual merchandising differ with their level of fashion involvement. The release holds oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the public figshare deposit.",
+  "methods_description": "Data were recorded with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz, using 16 channels over the frontal cortex and wavelengths of 760 and 830 nm. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released MATLAB structs were converted unchanged to SNIRF.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -55,11 +55,6 @@
       "identifier": "https://nemar.org/dataset/nm000792",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1371/journal.pone.0241578.s001",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -68,7 +63,7 @@
     "nirs"
   ],
   "sizes": [
-    "22.24 MB (33 files)"
+    "29.91 MB (53 files)"
   ],
   "formats": [
     ".json",
@@ -85,5 +80,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "229f5ce611f25e5fd5e2c146d2c920e2c3fcfff50e397f7387256b314b9334b6"
+  "source_hash": "06113cb528a946ab6355e60d8f8b0274856e02fef9f4ce7ee67514a129079d99"
 }
