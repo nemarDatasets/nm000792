@@ -25,13 +25,12 @@
   ],
   "SourceDatasets": [
     {
-      "URL": "https://plos.figshare.com/articles/dataset/The_data_set_of_20_subjects_hemodynamic_responses_occurred_by_different_visual_merchandising_types_/13486061",
-      "DOI": "doi:10.1371/journal.pone.0241578.s001"
+      "URL": "https://plos.figshare.com/articles/dataset/13486061"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1371/journal.pone.0241578).",
   "EthicsApprovals": [
     "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University."
   ],
-  "Version": "1.0.11"
+  "Version": "1.0.12"
 }

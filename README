@@ -1,4 +1,4 @@
-# fNIRS responses to fashion visual merchandising types by fashion involvement in healthy women (Kim et al. 2020)
+# Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0241578-blue)](https://doi.org/10.1371/journal.pone.0241578)
 
@@ -53,7 +53,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 ## Known gaps
 
-- Data item DOI 10.1371/journal.pone.0241578.s001 (figshare 13486061, CC BY 4.0) is the actual source file; the converter records the paper DOI as SourceDatasets..
+- Source file: PLOS figshare item 13486061 (https://plos.figshare.com/articles/dataset/13486061, CC BY 4.0), the S1 data file of the paper; SourceDatasets gives this URL.
 
 ## Source data, code and quality checks (version 1.0.1)
 
