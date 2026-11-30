@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women, aged 20 to 39, who viewed three types of fashion visual merchandising: fact-based, corrected-processing and creative. It was collected to examine whether consumers' prefrontal neural responses to visual merchandising differ with their level of fashion involvement. The release holds oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) from the public figshare deposit.",
-  "methods_description": "Data were recorded with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz, using 16 channels over the frontal cortex and wavelengths of 760 and 830 nm. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released MATLAB structs were converted unchanged to SNIRF.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women with differing levels of fashion involvement. Recordings were made while they viewed three types of fashion visual merchandising, and the study asks whether neural responses differ by merchandising type and involvement. The released data are oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Frontal cortex activity was recorded with a DYNOT 232 continuous-wave fNIRS system (16 channels, 1.81 Hz, wavelengths 760 and 830 nm). HbO and HbR concentration changes were computed with the modified Beer-Lambert law. Participants viewed three fashion visual merchandising types: fact-based, corrected-processing, and creative.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,9 +32,6 @@
     },
     {
       "term": "consumer neuroscience"
-    },
-    {
-      "term": "prefrontal cortex"
     },
     {
       "term": "hemoglobin concentration"
@@ -80,5 +77,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "06113cb528a946ab6355e60d8f8b0274856e02fef9f4ce7ee67514a129079d99"
+  "source_hash": "5921ffc7a76c173bd736806468de4b047e0e76ec393dfe6fd6e2aaa87fb99df0"
 }
