@@ -13,7 +13,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Source
 
 - Repository: figshare (figshare_collection:5249930)
-- Dataset DOI: https://doi.org/10.1371/journal.pone.0241578
+- Dataset DOI: https://doi.org/10.1371/journal.pone.0241578.s001 (https://plos.figshare.com/articles/dataset/13486061)
 - Authors (from the source dataset description; the repository account list differs): Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo
 - Publication year: 2020
 - Licence stated by the source: CC-BY-4.0
@@ -57,7 +57,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- sourcedata/figshare_5249930/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/figshare_5249930/: the original data archive (pone.0241578.s001.zip) as downloaded; the 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) were removed (see CHANGES and sourcedata/README).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 1 outlier recordings.

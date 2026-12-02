@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR copy
 
-## figshare_5249930/: the original release, exactly as downloaded
+## figshare_5249930/: the original data archive (paper figures and tables removed)
 
-- Source: figshare figshare_collection:5249930, DOI https://doi.org/10.1371/journal.pone.0241578, URL unknown
+- Source: PLOS Figshare dataset 13486061 (figshare_collection:5249930), DOI https://doi.org/10.1371/journal.pone.0241578.s001, URL https://plos.figshare.com/articles/dataset/13486061
 - Title (repository metadata): Is consumer neural response to visual merchandising types different depending on their fashion involvement? Is consumer neural response to visual merchandising types different depending on their fashi
 - Retrieved: 2026-11-04T01:46:57Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (licence of the collection's member articles); see LICENCE-source.txt.
-- Files: 11 of 11 original files (13,145,387 of 13,145,387 bytes), same relative paths as released. Archives are kept as released (not unpacked).
+- Files: 1 of 11 original collection files retained (13486061/pone.0241578.s001.zip); the 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) were removed on 2026-12-02 and remain available from the source repository. Archives are kept as released (not unpacked).
 - Checksums: figshare_5249930/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 11}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 13 files) are not part of the release and are not included.
 
