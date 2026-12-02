@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains fNIRS recordings of oxygenated and deoxygenated haemoglobin concentration changes from 20 healthy women with differing fashion involvement. Participants viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative) while frontal cortex activity was recorded. It is a BIDS-NIRS (SNIRF) conversion of the public figshare release accompanying the PLOS ONE paper, and the hemoglobin values are unchanged from that release.",
-  "methods_description": "Frontal cortex activity was recorded with a DYNOT 232 continuous-wave fNIRS system at 1.81 Hz using 16 channels and wavelengths of 760 and 830 nm. HbO and HbR concentration changes were calculated with the modified Beer-Lambert law. The study had IRB approval from Pusan National University.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women with differing levels of fashion involvement. Recordings were made while participants viewed three types of fashion visual merchandising (VM), to examine consumer neural responses to them. The BIDS-NIRS copy holds oxygenated and deoxygenated haemoglobin concentration changes from 16 frontal-cortex channels, converted unchanged from the public release.",
+  "methods_description": "Frontal cortex activity was recorded with a DYNOT 232 continuous-wave fNIRS system (16 channels, about 1.81 Hz, wavelengths 760 and 830 nm). HbO and HbR concentration changes were computed with the modified Beer-Lambert law. Participants viewed three fashion visual merchandising types. The released MATLAB structs were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -32,7 +32,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "frontal cortex"
     }
   ],
   "related_identifiers": [
@@ -50,6 +50,11 @@
       "identifier": "https://nemar.org/dataset/nm000792",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0241578.s001",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -66,12 +71,10 @@
     ".py",
     ".sh",
     ".snirf",
-    ".tif",
     ".tsv",
     ".txt",
-    ".xls",
     ".yml",
     ".zip"
   ],
-  "source_hash": "8cae3cea6d5a846bb8588fb83f9dc1aee660d35bddb133ee7adeec6ef743efbd"
+  "source_hash": "2d20146b6fc860eea585268fffc08b45960066a1f9ab8f2dce1df6a98fb30f72"
 }
