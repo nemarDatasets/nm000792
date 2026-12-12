@@ -1,4 +1,4 @@
-1.0.15 2026-12-02
+1.0.15 2026-12-12
   - Removed 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) from sourcedata/figshare_5249930/ (retaining 13486061/pone.0241578.s001.zip); no recording data changed.
   - Updated Dataset DOI in README, sourcedata/README, and dataset_description.json SourceDatasets to 10.1371/journal.pone.0241578.s001 (https://plos.figshare.com/articles/dataset/13486061).
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
