@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women with differing levels of fashion involvement. Recordings were made while participants viewed three types of fashion visual merchandising (VM), to examine consumer neural responses to them. The BIDS-NIRS copy holds oxygenated and deoxygenated haemoglobin concentration changes from 16 frontal-cortex channels, converted unchanged from the public release.",
-  "methods_description": "Frontal cortex activity was recorded with a DYNOT 232 continuous-wave fNIRS system (16 channels, about 1.81 Hz, wavelengths 760 and 830 nm). HbO and HbR concentration changes were computed with the modified Beer-Lambert law. Participants viewed three fashion visual merchandising types. The released MATLAB structs were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women with varying levels of fashion involvement. Participants viewed three types of fashion visual merchandising (fact-based, corrected-processing, creative) while frontal cortex activity was recorded. The release provides oxygenated and deoxygenated haemoglobin concentration changes converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Frontal cortex hemodynamics were recorded with a DYNOT 232 continuous-wave fNIRS system (16 channels, 1.81 Hz, wavelengths 760/830 nm). HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released MATLAB structs were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -29,10 +29,10 @@
       "term": "consumer neuroscience"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "frontal cortex"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -66,6 +66,7 @@
     "29.91 MB (53 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -76,5 +77,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "2d20146b6fc860eea585268fffc08b45960066a1f9ab8f2dce1df6a98fb30f72"
+  "source_hash": "87049d0c78bee1756f9a713f07b3e82b664ebff2e7d9a734959774733dde348d"
 }
