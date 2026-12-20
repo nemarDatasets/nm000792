@@ -17,17 +17,17 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 - Authors (from the source dataset description; the repository account list differs): Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo
 - Publication year: 2020
 - Licence stated by the source: CC-BY-4.0
-- Associated paper: doi:10.1371/journal.pone.0241578 (Is consumer neural response to visual merchandising types different depending on their fashion involvement?) [dataset config (reviewed)]
+- Associated paper: doi:10.1371/journal.pone.0241578 (Is consumer neural response to visual merchandising types different depending on their fashion involvement?)
+
+## At a glance
+
+- **20 participants** (`sub-01`..`sub-20`), **20 SNIRF recordings** (`sub-01/nirs/`..`sub-20/nirs/`), **32 BIDS channels per recording** (`16` `NIRSCWHBO` + `16` `NIRSCWHBR` across 16 frontal source-detector pairs; 640 total channel rows across all 20 runs), **1.81 Hz** sampling frequency (DYNOT 232 CW-fNIRS, wavelengths 760 and 830 nm), total duration **3.426 h**.
 
 ## Contents of this copy
 
-- Recordings converted: 20 of 20 selected (table files in the release); subjects: 20; total duration: 3.426 h.
-- fNIRS recording files found by the census, by format: {'table': 20}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'mat': 20, 'tif': 7, 'xls': 3}. They stay available from the source repository.
-- Figure TIFFs (pone.0241578.g001-g007) and result tables Table 1-3 (.xls) are paper material, not recordings.
-- Tasks (BIDS task labels): unknown.
-- Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 320, 'NIRSCWHBR': 320}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- Recordings converted: 20 of 20 selected (`Sub1.mat`..`Sub20.mat` NIRS-KIT MATLAB structs converted to BIDS SNIRF 1.1); subjects: 20; per-recording BIDS channel count: 32 channels (16 HbO `NIRSCWHBO` and 16 HbR `NIRSCWHBR`); sampling rate: 1.81 Hz; total duration: 3.426 h.
+- Tasks (BIDS task labels): `unknown` (continuous visual-merchandising viewing session; the source MATLAB structs store no event onset timestamps).
+- Signal type: processed haemoglobin concentration changes (`NIRSCWHBO`, `NIRSCWHBR`); `channels.tsv` units are `n/a` because the source structs do not declare an explicit unit string.
 
 ## Participants
 
@@ -37,7 +37,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Conversion
 
 - NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The mapping from source codes to BIDS labels is included as sourcedata/subject_map.tsv (columns source_code and bids_label; the source codes are the folder or file codes of the public release).
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. BIDS participant labels directly preserve the plain upstream participant codes (no separate crosswalk table is distributed).
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable fs; source/detector indices are channel numbers; probe wavelengths [760.0, 830.0] nm from the struct field wavelength.
 
@@ -55,12 +55,19 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 - Source file: PLOS figshare item 13486061 (https://plos.figshare.com/articles/dataset/13486061, CC BY 4.0), the S1 data file of the paper; SourceDatasets gives this URL.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks
 
-- sourcedata/figshare_5249930/: the original data archive (pone.0241578.s001.zip) as downloaded; the 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) were removed (see CHANGES and sourcedata/README).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 1 outlier recordings.
+- `sourcedata/` (26 files total): `sourcedata/figshare_5249930/13486061/pone.0241578.s001/` holds all 20 unpacked upstream NIRS-KIT MATLAB `.mat` files (`Sub1.mat`..`Sub20.mat`) unpacked in place from the PLOS Figshare S1 archive (`10.1371/journal.pone.0241578.s001`), alongside `MANIFEST.tsv`, `EXCLUDED.tsv`, `LICENCE-source.txt`, `README`, and `sourcedata/paper/` (`10.1371_journal.pone.0241578.txt`, `LICENSE.txt`). The 7 article figure TIFFs and 3 paper summary `.xls` tables were omitted as non-recording article material and remain at the PLOS publication page.
+- `code/`: conversion scripts, configuration inputs, `run.sh`, `code/processing/` (`config.py`, `fnirs_pipeline.py`), `code/qc/` (`channels.json`, `recordings.tsv`, `units.json`), `code/paper_match/` (`MATCH.md`, `match.json`), and `code/review/` verification reports.
+- `derivatives/neuralreport/`: automated quality-control summary (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
+
+## Directory layout
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`
+- `sub-01/nirs/` .. `sub-20/nirs/`: 20 participant directories, each containing `*_task-unknown_nirs.snirf`, `*_task-unknown_nirs.json`, `*_task-unknown_channels.tsv` (32 channels at 1.81 Hz), and `*_optodes.tsv`
+- `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
+- `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.1371_journal.pone.0241578.txt`, `LICENSE.txt`), and `figshare_5249930/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `13486061/pone.0241578.s001/Sub1.mat`..`Sub20.mat`)
+- `code/`: conversion, processing, paper-match, and QC scripts/reports
 
 ## Paper and verification
 

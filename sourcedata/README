@@ -1,22 +1,7 @@
 # sourcedata of this NEMAR copy
 
-## figshare_5249930/: the original data archive (paper figures and tables removed)
+## figshare_5249930/: unpacked upstream MATLAB release files
 
-- Source: PLOS Figshare dataset 13486061 (figshare_collection:5249930), DOI https://doi.org/10.1371/journal.pone.0241578.s001, URL https://plos.figshare.com/articles/dataset/13486061
-- Title (repository metadata): Is consumer neural response to visual merchandising types different depending on their fashion involvement? Is consumer neural response to visual merchandising types different depending on their fashi
-- Retrieved: 2026-11-04T01:46:57Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
-- Licence stated by the source: CC-BY-4.0 (licence of the collection's member articles); see LICENCE-source.txt.
-- Files: 1 of 11 original collection files retained (13486061/pone.0241578.s001.zip); the 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) were removed on 2026-12-02 and remain available from the source repository. Archives are kept as released (not unpacked).
-- Checksums: figshare_5249930/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 11}.
-- Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 13 files) are not part of the release and are not included.
-
-## Privacy screen of the original files
-
-Every original file was screened (archives and office files member by member, HDF5/SNIRF and MAT strings, EDF headers, text). A file is left out when it holds a direct identifier: an e-mail address outside documentation files, a phone number, an identifier label (medical-record number, birth-date or patient-name labels), a filled person-name header field, a participant code that the BIDS conversion replaced by a pseudonym, an EDF patient field with a name or birth date, a camera photograph, or audio/video. Matched text is never recorded.
-- Left out: 0 files (0 bytes); reasons (files): none. List: figshare_5249930/EXCLUDED.tsv.
-- Dates and times: 0 included files contain date strings (acquisition dates/times as released by the authors). They are kept unchanged in sourcedata; the BIDS files of this copy carry no recording dates.
-- The BIDS validator does not read sourcedata/.
-
-## paper/
-
-
+- Source: PLOS Figshare dataset item 13486061 (`figshare_collection:5249930`), DOI https://doi.org/10.1371/journal.pone.0241578.s001, URL https://plos.figshare.com/articles/dataset/13486061
+- Licence stated by the source: CC-BY-4.0 (see `LICENCE-source.txt`).
+- Files (26 files total under `sourcedata/`): `figshare_5249930/13486061/pone.0241578.s001/` contains all 20 unpacked upstream NIRS-KIT MATLAB files (`Sub1.mat`..`Sub20.mat`) unpacked in place from the upstream S1 dataset archive so every file is directly readable and screened; `figshare_5249930/MANIFEST.tsv` and `EXCLUDED.tsv` record original archive checksums (the 7 article figure TIFFs and 3 paper summary tables remain at the PLOS article page); `paper/10.1371_journal.pone.0241578.txt` and `paper/LICENSE.txt` hold the CC-BY plain-text paper extract. BIDS labels `sub-01..sub-20` directly correspond to `Sub1..Sub20`.

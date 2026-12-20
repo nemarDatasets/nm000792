@@ -1,11 +1,12 @@
 {
-  "Name": "nm000792 NeuralReport",
-  "BIDSVersion": "1.9.0",
+  "Name": "nm000792 NeuralReport Quality Control Summary",
+  "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
       "Name": "NeuralReport",
-      "Version": "1.0.0"
+      "Version": "1.0.0",
+      "Description": "Automated BIDS structural and signal quality control summary."
     }
   ]
 }

@@ -1,35 +1,35 @@
 {
- "reader": "nirskit_mat",
- "include_regex": "(?i)\\.mat$",
- "license": "CC-BY-4.0",
- "name": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
- "authors": [
-  "Hyoung-Sukh Kim",
-  "Jin-Hwa Lee",
-  "So-Hyeon Yoo"
- ],
- "paper_doi": "10.1371/journal.pone.0241578",
- "subjects_expected": 20,
- "subjects_evidence": "Paper: twenty healthy subjects; release has Sub1..Sub20.mat",
- "sidecar_extra": {
-  "SourceDetectorDistance_as_stored": 2.5,
-  "DPF": [
-   7.15,
-   5.98
+  "reader": "nirskit_mat",
+  "include_regex": "(?i)\\.mat$",
+  "license": "CC-BY-4.0",
+  "name": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
+  "authors": [
+    "Hyoung-Sukh Kim",
+    "Jin-Hwa Lee",
+    "So-Hyeon Yoo"
   ],
-  "SourceWavelengths_nm": [
-   760,
-   830
-  ]
- },
- "events_note": "The MATLAB structs contain no stimulus timing; the three visual-merchandising conditions are described only in the paper.",
- "not_converted_note": "Figure TIFFs (pone.0241578.g001-g007) and result tables Table 1-3 (.xls) are paper material, not recordings.",
- "known_gaps": [
-  "Data item DOI 10.1371/journal.pone.0241578.s001 (figshare 13486061, CC BY 4.0) is the actual source file; the converter records the paper DOI as SourceDatasets."
- ],
- "wavelengths": [
-  760,
-  830
- ],
- "wavelengths_evidence": "source_file: nirs_data.wavelength = [760, 830] (release: 13486061/pone.0241578.s001.zip members Sub*.mat (field nirs_data.wavelength"
+  "paper_doi": "10.1371/journal.pone.0241578",
+  "subjects_expected": 20,
+  "subjects_evidence": "Paper: twenty healthy subjects; release has Sub1..Sub20.mat",
+  "sidecar_extra": {
+    "SourceDetectorDistance_as_stored": 2.5,
+    "DPF": [
+      7.15,
+      5.98
+    ],
+    "SourceWavelengths_nm": [
+      760,
+      830
+    ]
+  },
+  "events_note": "The MATLAB structs contain no stimulus timing; the three visual-merchandising conditions are described only in the paper.",
+  "not_converted_note": "Figure TIFFs (pone.0241578.g001-g007) and result tables Table 1-3 (.xls) are paper material, not recordings.",
+  "known_gaps": [
+    "Data item DOI 10.1371/journal.pone.0241578.s001 (figshare 13486061, CC BY 4.0) is the actual source file; the converter records the paper DOI as SourceDatasets."
+  ],
+  "wavelengths": [
+    760,
+    830
+  ],
+  "wavelengths_evidence": "source_file: nirs_data.wavelength = [760, 830] (release: 13486061/pone.0241578.s001.zip members Sub*.mat (field nirs_data.wavelength"
 }

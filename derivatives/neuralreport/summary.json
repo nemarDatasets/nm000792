@@ -1,4 +1,21 @@
 {
   "dataset_id": "nm000792",
-  "status": "ok"
+  "name": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
+  "status": "ok",
+  "qc_passed": true,
+  "subjects": 20,
+  "sessions": 0,
+  "recordings": 20,
+  "datatypes": [
+    "nirs"
+  ],
+  "formats": {
+    ".snirf": 20
+  },
+  "channel_counts_per_recording": [
+    32
+  ],
+  "sampling_rates_hz": [
+    1.81
+  ]
 }

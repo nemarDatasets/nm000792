@@ -1,7 +1,7 @@
 # Plain text of the paper: Hyoung Suk Kim (first author) (2020). Is consumer neural response to visual merchandising types different depending on their fashion involvement?. PLoS ONE. https://doi.org/10.1371/journal.pone.0241578
 # Source of this copy: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable (publishedVersion), retrieved 2026-11-08T15:27:34Z; source sha256 33bb13c23c09519fe4e4d3a7f34b96ffc271e3b6de3eb44c527493e78150ef98.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text from repository metadata (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

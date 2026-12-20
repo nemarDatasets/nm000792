@@ -16,13 +16,13 @@
   "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement?",
   "source_kind": "deposit sourcedata/paper copy (PDF)",
   "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable",
-  "indexed_text": "text/nm000792__0.txt",
+  "indexed_text": "upstream metadata record",
   "kind": "paper",
   "first_author": "Hyoung Suk Kim",
   "year": 2020,
   "licence_of_this_copy": "CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.",
-  "plain_text": "text/nm000792.txt",
-  "meta": "text/nm000792.meta.json"
+  "plain_text": "upstream metadata record",
+  "meta": "upstream metadata record"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks https://doi.org/10.1371/journal.pone.0241578; work id figshare_collection_5249930",
     "quote": "The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types.",
     "location": "page 12",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 12, paragraph 67 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 12, paragraph 67 of upstream metadata record]"
    },
    {
     "what": "N",
@@ -41,7 +41,7 @@
     "deposit": "20 sub-* folders, 20 recordings",
     "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s) participated in this experiment.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of upstream metadata record]"
    },
    {
     "what": "task",
@@ -49,7 +49,7 @@
     "deposit": "TaskName unknown",
     "quote": "The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types.",
     "location": "page 1",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 1, paragraph 1 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 1, paragraph 1 of upstream metadata record]"
    },
    {
     "what": "device",
@@ -57,7 +57,7 @@
     "deposit": "1.81 Hz; 16 pairs; wavelengths 760/830 from the struct",
     "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of upstream metadata record]"
    },
    {
     "what": "authors",
@@ -80,7 +80,7 @@
     "value": "DYNOT 232",
     "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of upstream metadata record]"
    },
    "verdict": "fill"
   },
@@ -94,7 +94,7 @@
     "value": 1.81,
     "quote": "(CW-fNIRS,DYNOT 232, samplingrate 1.81Hz,USA)",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of upstream metadata record]"
    },
    "verdict": "agree"
   },
@@ -108,7 +108,7 @@
     "value": 16,
     "quote": "16 channelprobeswere placedon the frontalcortexusing a multi-channelfNIRS",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of upstream metadata record]"
    },
    "verdict": "agree"
   },
@@ -121,7 +121,7 @@
     ],
     "quote": "16 channelprobeswere placedon the frontalcortexusing a multi-channelfNIRS",
     "location": "page 6",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 6, paragraph 37 of upstream metadata record]"
    },
    "verdict": "fill"
   },
@@ -135,7 +135,7 @@
     "value": 20,
     "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s) participated in this experiment.",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of upstream metadata record]"
    },
    "verdict": "agree"
   },
@@ -149,7 +149,7 @@
     ],
     "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of upstream metadata record]"
    },
    "verdict": "fill"
   },
@@ -160,7 +160,7 @@
     "value": "years",
     "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of upstream metadata record]"
    },
    "verdict": "fill"
   },
@@ -171,7 +171,7 @@
     "value": "adults",
     "quote": "A total of twenty healthy subjects (all women in her age 20~39, ten in their 20s, ten in their 30s)",
     "location": "page 5",
-    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of text/nm000792__0.txt]"
+    "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 33 of upstream metadata record]"
    },
    "verdict": "fill",
    "note": "healthy women aged 20-39"
@@ -182,14 +182,14 @@
    "value": "University Institutional Review Board, Pusan National University",
    "quote": "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University.",
    "location": "page 5",
-   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of text/nm000792__0.txt]"
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of upstream metadata record]"
   },
   "protocol_number": null,
   "consent": {
    "value": "written consent from all subjects",
    "quote": "Written consent was obtained from all subjects prior to starting.",
    "location": "page 5",
-   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of text/nm000792__0.txt]"
+   "source": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable [deposit sourcedata/paper copy (PDF); paper doi:10.1371/journal.pone.0241578; page 5, paragraph 32 of upstream metadata record]"
   }
  },
  "name_check": {

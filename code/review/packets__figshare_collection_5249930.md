@@ -1,9 +1,9 @@
 # Review packet: figshare_collection_5249930
 
 - cid: figshare_collection:5249930 | family: table | census format: generic:mat | device: unknown | licence: unknown | census hours 3.43 | census participants 20
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/figshare_collection_5249930/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids (commit c23d9f42a1)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/c23d9f42a1/scripts/fnirs_bids/configs/figshare_collection_5249930.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit c23d9f42a1)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
@@ -109,10 +109,10 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter",
       "Version": "c23d9f42a1",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
-      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+      "CodeURL": "https://github.com/bruAristimunha/fnirs_bids/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS dataset"
     }
   ],
   "SourceDatasets": [
@@ -162,7 +162,7 @@ sub-20
 ```
 # Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)
 
-Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
 ## Original description (repository metadata, shortened)
 
