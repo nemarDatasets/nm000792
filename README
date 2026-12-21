@@ -5,10 +5,10 @@
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0241578.txt) says: "[...] fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
+- The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0241578.txt) says: "Signals from the fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
 ## Original description (repository metadata, shortened)
 
-This study investigated consumers' responses to fashion visual merchandising (VM) from a neuroscientific perspective. The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types. [...]
+This study investigated consumers' responses to fashion visual merchandising (VM) from a neuroscientific perspective. The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types.
 
 ## Source
 
@@ -64,7 +64,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Directory layout
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`
-- `sub-01/nirs/` .. `sub-20/nirs/`: 20 participant directories, each containing `*_task-unknown_nirs.snirf`, `*_task-unknown_nirs.json`, `*_task-unknown_channels.tsv` (32 channels at 1.81 Hz), and `*_optodes.tsv`
+- `sub-01/nirs/` .. `sub-20/nirs/`: 20 participant directories, each containing `*_task-unknown_nirs.snirf`, `*_task-unknown_nirs.json`, `*_task-unknown_channels.tsv` (32 channels at 1.81 Hz), `*_optodes.tsv`, and `*_coordsystem.json`
 - `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
 - `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.1371_journal.pone.0241578.txt`, `LICENSE.txt`), and `figshare_5249930/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `13486061/pone.0241578.s001/Sub1.mat`..`Sub20.mat`)
 - `code/`: conversion, processing, paper-match, and QC scripts/reports
@@ -72,7 +72,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Paper and verification
 
 - Paper: Hyoung Suk Kim (first author) (2020). Is consumer neural response to visual merchandising types different depending on their fashion involvement?. PLoS ONE. https://doi.org/10.1371/journal.pone.0241578
-- Association with this dataset: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks http [...]; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
+- Association with this dataset: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks https://doi.org/10.1371/journal.pone.0241578; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
 - Checked against this deposit at commit a96d4bc9cfbe (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (3): device.sampling_rate_hz (1.81); placement.n_channels (16); participants.n (20).
 - Filled in from the paper (2): ManufacturersModelName = DYNOT 232 in *_nirs.json (20 files) (doi:10.1371/journal.pone.0241578, page 6, paragraph 37); EthicsApprovals = The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University. in dataset_description.json (doi:10.1371/journal.pone.0241578, page 5, paragraph 32).

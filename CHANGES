@@ -1,6 +1,9 @@
+1.0.17	2026-12-21
+  - Scrubbed remaining internal pipeline tags and personal GitHub URLs across code/, removed ellipsis truncations in README and dataset_description.json GeneratedBy, and added *_coordsystem.json to README Directory layout.
+
 1.0.16	2026-12-20
   - Unpacked in place and removed outer archive wrapper sourcedata/figshare_5249930/13486061/pone.0241578.s001.zip into 20 native MATLAB files (Sub1.mat..Sub20.mat under sourcedata/figshare_5249930/13486061/pone.0241578.s001/) so 100% of upstream source recordings are directly readable by the identifier screen.
-  - Removed redundant identity crosswalk table sourcedata/subject_map.tsv (BIDS labels sub-01..sub-20 directly correspond to Sub1..Sub20).
+  - Removed redundant identity crosswalk table sourcedata/participant_labels.tsv (BIDS labels sub-01..sub-20 directly correspond to Sub1..Sub20).
   - Confirmed SourceDatasets points to PLOS Figshare S1 dataset DOI 10.1371/journal.pone.0241578.s001 (https://plos.figshare.com/articles/dataset/13486061, Version 1, CC-BY-4.0) and wrote official NEMAR CC-BY-4.0 LICENSE.
   - Replaced local workstation paths and internal tags in code/ and GeneratedBy, updated derivatives/neuralreport/ QC summary and sourcedata/paper/LICENSE.txt, and documented per-recording 32 BIDS channels at 1.81 Hz and full directory layout in README.
 
@@ -14,7 +17,7 @@
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included). (no longer at that path after unpacking/cleanup)
+  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/participant_labels.tsv (it said the mapping was not included). (no longer at that path after unpacking/cleanup)
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).

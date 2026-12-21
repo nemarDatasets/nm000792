@@ -14,7 +14,7 @@
   "GeneratedBy": [
     {
       "Name": "Depositor processing (as released)",
-      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0241578.txt) says: \"[...] fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs."
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0241578.txt) says: \"Signals from the fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows.\" Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs."
     },
     {
       "Name": "fnirs_bids converter",
@@ -34,5 +34,5 @@
   "EthicsApprovals": [
     "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University."
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

@@ -111,7 +111,7 @@
     {
       "Name": "fnirs_bids converter",
       "Version": "c23d9f42a1",
-      "CodeURL": "https://github.com/bruAristimunha/fnirs_bids/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "",
       "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS dataset"
     }
   ],
@@ -162,11 +162,11 @@ sub-20
 ```
 # Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)
 
-NEMAR BIDS dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+NEMAR BIDS dataset of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
-This study investigated consumers' responses to fashion visual merchandising (VM) from a neuroscientific perspective. The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types. [...]
+This study investigated consumers' responses to fashion visual merchandising (VM) from a neuroscientific perspective. The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types. 
 
 ## Source
 

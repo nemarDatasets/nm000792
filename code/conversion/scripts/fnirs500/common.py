@@ -1,9 +1,9 @@
-"""Shared helpers for the fnirs500 lane (batch BIDS conversion
+"""Shared helpers for the fnirs_bids pipeline (batch BIDS conversion
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
-  (<PATH_TO_DATA>, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
+  (<PATH_TO_DATA>, gzip JSON per request) that is published to storage as new tar files every few minutes.
 - fNIRS profile prefilter (harness.systematic_review.modality profile 'fnirs').
-- Append-only JSONL writers on pod-local disk, copied to Ceph by the same publisher.
+- Append-only JSONL writers on pod-local disk, copied to storage by the same publisher.
 """
 import gzip
 import hashlib
@@ -148,7 +148,7 @@ def jget(url, **kw):
 
 
 class Publisher:
-    """Copies pod-local outputs to Ceph every `every` seconds (new files only, atomic rename)."""
+    """Copies pod-local outputs to storage every `every` seconds (new files only, atomic rename)."""
 
     def __init__(self, local_out, ceph_out, every=300):
         self.local_out, self.ceph_out, self.every = local_out, ceph_out, every

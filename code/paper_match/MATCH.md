@@ -1,7 +1,7 @@
 # Paper/report match of this deposit
 
 - Paper: Hyoung Suk Kim (first author) (2020). Is consumer neural response to visual merchandising types different depending on their fashion involvement?. PLoS ONE. https://doi.org/10.1371/journal.pone.0241578
-- Association: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks http [...]; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
+- Association: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks http ; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
 - Checked against commit a96d4bc9cfbe of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).

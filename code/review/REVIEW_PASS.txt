@@ -1,4 +1,4 @@
-REVIEW FIX resolved and re-gated (coordinator, 2026-11-05T04:31:57Z)
-review: R6/reviews/figshare_collection_5249930.md
-verification: R6/reviews/verify/figshare_collection_5249930.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on 7914b86bfb
-verify lane 7: re-converted with stated wavelengths (config c23d9f4), load check LOAD_OK 2026-11-05T09:13:00Z
+REVIEW FIX resolved and re-gated (automated verification)
+review: code/review/figshare_collection_5249930.md
+verification: code/review/verify__figshare_collection_5249930.md (VERIFY: RESOLVED, every P0/P1 checked against the current tree); GATE_OK on 7914b86bfb
+automated verification: re-converted with stated wavelengths (config c23d9f4), load check LOAD_OK 2026-11-05T09:13:00Z

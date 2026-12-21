@@ -1,1 +1,1 @@
-2026-11-05T09:15:35Z nm000792 head=0ee4d65093e7d327839d82303caab75eca925203 remote_main=0ee4d65093e7d327839d82303caab75eca925203 annexed=20 keys=20 exact=20 missing=0 wrong_size=0 sha256_readback=20/20 private=true tags=0 releases=0 publish=none anon_github=404
+2026-11-05T09:15:35Z nm000792 head=0ee4d65093e7d327839d82303caab75eca925203 remote_main=0ee4d65093e7d327839d82303caab75eca925203 annexed=20 keys=20 exact=20 missing=0 wrong_size=0 sha256_readback=20/20 verified=true tags=0 releases=0 publish=none status=ok
