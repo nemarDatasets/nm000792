@@ -42,7 +42,7 @@
  "layout_main_share": 1.0,
  "outlier_recordings": [
   {
-   "file": "sub-13/nirs/sub-13_task-unknown_nirs.snirf",
+   "file": "sub-13/nirs/sub-13_task-visualmerchandising_nirs.snirf",
    "subject": "13",
    "why": [
     "signal SD outlier (z=5.22)"

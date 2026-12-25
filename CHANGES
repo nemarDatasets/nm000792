@@ -1,3 +1,8 @@
+1.0.18	2026-12-25
+  - Renamed task-unknown to task-visualmerchandising in 60 files (20 recordings) and set TaskName, following the task described in the paper.
+  - Set Name to the title of the PLOS Figshare data record (10.1371/journal.pone.0241578.s001, version 1).
+  - Aligned README, its directory layout and code/README with the removal of sourcedata/. No signal data changed.
+
 1.0.17	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Scrubbed remaining internal pipeline tags and personal GitHub URLs across code/, removed ellipsis truncations in README and dataset_description.json GeneratedBy, and added *_coordsystem.json to README Directory layout.

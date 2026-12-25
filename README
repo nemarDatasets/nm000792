@@ -1,13 +1,11 @@
-# Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)
-
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+# The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types.
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pone.0241578-blue)](https://doi.org/10.1371/journal.pone.0241578)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 ## Dataset type: derivative
 - dataset_description.json says DatasetType "derivative" because the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. The values are those of the release, unchanged.
-- The associated paper (text copy in sourcedata/paper/10.1371_journal.pone.0241578.txt) says: "Signals from the fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
+- The associated paper says: "Signals from the fNIRS device were used to calculate concentration changes of HbO and HbR (i.e., ΔCHbO(t) and ΔCHbR(t)) using the modified Beer-Lambert law (MBLL) as follows." Whether further processing steps described in the paper (for example filtering, detrending or motion correction) were applied to the released files is not stated by the source, unless noted elsewhere in this README. Source format as read by the converter: NIRS-KIT-style MATLAB structs.
 ## Original description (repository metadata, shortened)
 
 This study investigated consumers' responses to fashion visual merchandising (VM) from a neuroscientific perspective. The brain activations of 20 subjects differently involved in fashion were recorded using functional near-infrared spectroscopy in response to three different fashion VM types.
@@ -21,6 +19,10 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 - Licence stated by the source: CC-BY-4.0
 - Associated paper: doi:10.1371/journal.pone.0241578 (Is consumer neural response to visual merchandising types different depending on their fashion involvement?)
 
+## Source record title
+
+`Name` in dataset_description.json is the title of the PLOS Figshare data record (version 1). The paper has its own title, given under "Paper and verification".
+
 ## At a glance
 
 - **20 participants** (`sub-01`..`sub-20`), **20 SNIRF recordings** (`sub-01/nirs/`..`sub-20/nirs/`), **32 BIDS channels per recording** (`16` `NIRSCWHBO` + `16` `NIRSCWHBR` across 16 frontal source-detector pairs; 640 total channel rows across all 20 runs), **1.81 Hz** sampling frequency (DYNOT 232 CW-fNIRS, wavelengths 760 and 830 nm), total duration **3.426 h**.
@@ -28,7 +30,8 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Contents of this copy
 
 - Recordings converted: 20 of 20 selected (`Sub1.mat`..`Sub20.mat` NIRS-KIT MATLAB structs converted to BIDS SNIRF 1.1); subjects: 20; per-recording BIDS channel count: 32 channels (16 HbO `NIRSCWHBO` and 16 HbR `NIRSCWHBR`); sampling rate: 1.81 Hz; total duration: 3.426 h.
-- Tasks (BIDS task labels): `unknown` (continuous visual-merchandising viewing session; the source MATLAB structs store no event onset timestamps).
+- Task: `task-visualmerchandising` — viewing three types of fashion visual merchandising (fact-based, corrected-processing and creative), as described in the paper. The label comes from the paper, not from the source files, which store no task name or event timestamps.
+- Duration: the paper describes a 125-second session; the released recordings are longer (see `RecordingDuration` in each `*_nirs.json`). The source does not explain the difference.
 - Signal type: processed haemoglobin concentration changes (`NIRSCWHBO`, `NIRSCWHBR`); `channels.tsv` units are `n/a` because the source structs do not declare an explicit unit string.
 
 ## Participants
@@ -39,7 +42,7 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 ## Conversion
 
 - NIRS-KIT-style MATLAB structs were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR/HbT; BIDS types NIRSCWHBO/NIRSCWHBR, HbT as MISC); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a).
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. BIDS participant labels directly preserve the plain upstream participant codes (no separate crosswalk table is distributed).
+- Subject labels are `sub-01` to `sub-20`, one per participant.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - Notes from the readers: NIRS-KIT-style MATLAB struct (v5); fs from variable fs; source/detector indices are channel numbers; probe wavelengths [760.0, 830.0] nm from the struct field wavelength.
 
@@ -59,27 +62,22 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 ## Source data, code and quality checks
 
-- `sourcedata/` (26 files total): `sourcedata/figshare_5249930/13486061/pone.0241578.s001/` holds all 20 unpacked upstream NIRS-KIT MATLAB `.mat` files (`Sub1.mat`..`Sub20.mat`) unpacked in place from the PLOS Figshare S1 archive (`10.1371/journal.pone.0241578.s001`), alongside `MANIFEST.tsv`, `EXCLUDED.tsv`, `LICENCE-source.txt`, `README`, and `sourcedata/paper/` (`10.1371_journal.pone.0241578.txt`, `LICENSE.txt`). The 7 article figure TIFFs and 3 paper summary `.xls` tables were omitted as non-recording article material and remain at the PLOS publication page.
+- Original source files: this copy ships no `sourcedata/`. The 20 MATLAB files are available from https://plos.figshare.com/articles/dataset/13486061; the article, its figures and its summary tables are available from PLOS.
 - `code/`: conversion scripts, configuration inputs, `run.sh`, `code/processing/` (`config.py`, `fnirs_pipeline.py`), `code/qc/` (`channels.json`, `recordings.tsv`, `units.json`), `code/paper_match/` (`MATCH.md`, `match.json`), and `code/review/` verification reports.
 - `derivatives/neuralreport/`: automated quality-control summary (`dataset_description.json`, `README.md`, `report.html`, `summary.json`).
 
 ## Directory layout
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`
-- `sub-01/nirs/` .. `sub-20/nirs/`: 20 participant directories, each containing `*_task-unknown_nirs.snirf`, `*_task-unknown_nirs.json`, `*_task-unknown_channels.tsv` (32 channels at 1.81 Hz), `*_optodes.tsv`, and `*_coordsystem.json`
+- `sub-01/nirs/` .. `sub-20/nirs/`: 20 participant directories, each containing `*_task-visualmerchandising_nirs.snirf`, `*_task-visualmerchandising_nirs.json`, `*_task-visualmerchandising_channels.tsv` (32 channels at 1.81 Hz), `*_optodes.tsv`, and `*_coordsystem.json`
 - `derivatives/neuralreport/`: `dataset_description.json`, `README.md`, `report.html`, `summary.json`
-- `sourcedata/`: `README`, `LICENCE-source.txt`, `paper/` (`10.1371_journal.pone.0241578.txt`, `LICENSE.txt`), and `figshare_5249930/` (`MANIFEST.tsv`, `EXCLUDED.tsv`, `13486061/pone.0241578.s001/Sub1.mat`..`Sub20.mat`)
 - `code/`: conversion, processing, paper-match, and QC scripts/reports
 
 ## Paper and verification
 
 - Paper: Hyoung Suk Kim (first author) (2020). Is consumer neural response to visual merchandising types different depending on their fashion involvement?. PLoS ONE. https://doi.org/10.1371/journal.pone.0241578
-- Association with this dataset: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks https://doi.org/10.1371/journal.pone.0241578; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative) / deposit TaskName unknown; device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
-- Checked against this deposit at commit a96d4bc9cfbe (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (3): device.sampling_rate_hz (1.81); placement.n_channels (16); participants.n (20).
-- Filled in from the paper (2): ManufacturersModelName = DYNOT 232 in *_nirs.json (20 files) (doi:10.1371/journal.pone.0241578, page 6, paragraph 37); EthicsApprovals = The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University. in dataset_description.json (doi:10.1371/journal.pone.0241578, page 5, paragraph 32).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (4): placement.regions (frontal cortex); participants.age_range (20, 39); participants.age_unit (years); participants.population (adults).
-- Disagrees (0): nothing.
+- Association with this dataset: confirmed (data statement: S1 Dataset (PLOS supporting information, figshare collection 5249930) = recorded fNIRS data of the 20 subjects / deposit ReferencesAndLinks https://doi.org/10.1371/journal.pone.0241578; N: 20 healthy women / deposit 20 sub-* folders, 20 recordings; task: viewing three fashion visual-merchandising types (fact-based, corrected-processing, creative); device: DYNOT 232 CW-fNIRS, 1.81 Hz, 16 channels on the frontal cortex / deposit 1.81 Hz; 16 pairs; wavelengths 760/830 from the struct; authors: Hyoung Suk Kim, Jin-Hwa Lee, So-Hyeon Yoo / deposit Authors: Hyoung-Sukh Kim; Jin-Hwa Lee; So-Hyeon Yoo).
+- The paper-to-dataset comparison is in `code/paper_match/MATCH.md`. It was made on an earlier version, when the task label was still `unknown`.
 - Ethics (paper): "The experiment was conducted upon the approval of the University Institutional Review Board, Pusan National University." (doi:10.1371/journal.pone.0241578, page 5, paragraph 32); consent: "Written consent was obtained from all subjects prior to starting.".
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
