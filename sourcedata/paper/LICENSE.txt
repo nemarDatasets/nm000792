@@ -1,9 +1,0 @@
-Paper: Is consumer neural response to visual merchandising types different depending on their fashion involvement?
-DOI: https://doi.org/10.1371/journal.pone.0241578
-Journal / year: PLoS ONE 2020
-File: 10.1371_journal.pone.0241578.txt (plain-text extract of the open-access article)
-Downloaded from: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable (final URL https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0241578&type=printable)
-Version: publishedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W3117981876 location https://doi.org/10.1371/journal.pone.0241578 field "license" = 'cc-by'; retrieved 2026-11-05T11:18:52Z.
-The plain-text extract of the open-access article is included here; the original PDF is available at the DOI above. Please cite the paper; the licence terms above apply to this file.

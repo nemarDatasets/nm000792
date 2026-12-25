@@ -1,7 +1,0 @@
-# sourcedata of this NEMAR copy
-
-## figshare_5249930/: unpacked upstream MATLAB release files
-
-- Source: PLOS Figshare dataset item 13486061 (`figshare_collection:5249930`), DOI https://doi.org/10.1371/journal.pone.0241578.s001, URL https://plos.figshare.com/articles/dataset/13486061
-- Licence stated by the source: CC-BY-4.0 (see `LICENCE-source.txt`).
-- Files (26 files total under `sourcedata/`): `figshare_5249930/13486061/pone.0241578.s001/` contains all 20 unpacked upstream NIRS-KIT MATLAB files (`Sub1.mat`..`Sub20.mat`) unpacked in place from the upstream S1 dataset archive so every file is directly readable and screened; `figshare_5249930/MANIFEST.tsv` and `EXCLUDED.tsv` record original archive checksums (the 7 article figure TIFFs and 3 paper summary tables remain at the PLOS article page); `paper/10.1371_journal.pone.0241578.txt` and `paper/LICENSE.txt` hold the CC-BY plain-text paper extract. BIDS labels `sub-01..sub-20` directly correspond to `Sub1..Sub20`.
