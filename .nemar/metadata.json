@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women with differing levels of fashion involvement, collected while they viewed three types of fashion visual merchandising. It provides oxygenated and deoxygenated haemoglobin concentration changes over 16 frontal source-detector pairs, converted to BIDS-NIRS (SNIRF). The study examines consumer neural responses to visual merchandising from a neuroscientific perspective.",
-  "methods_description": "Recordings used a DYNOT 232 continuous-wave fNIRS system (760 and 830 nm) at 1.81 Hz with 16 frontal channels. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released NIRS-KIT-style MATLAB structs were converted unchanged to SNIRF 1.1.",
+  "title": "The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings of hemodynamic responses from 20 healthy women viewing three types of fashion visual merchandising (fact-based, corrected-processing and creative). Recordings were made over the frontal cortex with 16 source-detector pairs. The release provides oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF). It supports study of how consumers' neural responses to visual merchandising vary with fashion involvement.",
+  "methods_description": "Data were recorded with a DYNOT 232 continuous-wave fNIRS system (wavelengths 760 and 830 nm, 1.81 Hz sampling) using 16 frontal source-detector pairs. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released NIRS-KIT-style MATLAB structs were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -23,16 +23,24 @@
       "term": "visual merchandising"
     },
     {
-      "term": "fashion involvement"
+      "term": "hemodynamic response"
     },
     {
       "term": "consumer neuroscience"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "fashion involvement"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "Oxyhemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D010108"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -63,7 +71,7 @@
     "nirs"
   ],
   "sizes": [
-    "34.88 MB (73 files)"
+    "29.91 MB (53 files)"
   ],
   "formats": [
     ".html",
@@ -76,5 +84,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3cacea69ed0bd3eec5661cd9e36203fa96b6abf6aa0fac3beca79a4b52a956d4"
+  "source_hash": "2270f0351ace9782e3593ec7770f607adc7f4296bd114b611b5f579fd11d56ff"
 }
