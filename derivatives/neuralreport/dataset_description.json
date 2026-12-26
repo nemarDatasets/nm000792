@@ -1,12 +1,12 @@
 {
-  "Name": "The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types. — NeuralReport Quality Control Summary",
+  "Name": "NeuralReport Quality Control & Feasibility Report",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
-      "Name": "NeuralReport",
-      "Version": "1.0.0",
-      "Description": "Automated BIDS structural and signal quality control summary."
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
     }
   ]
 }
