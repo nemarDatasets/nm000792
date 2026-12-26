@@ -31,8 +31,8 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 - Recordings converted: 20 of 20 selected (`Sub1.mat`..`Sub20.mat` NIRS-KIT MATLAB structs converted to BIDS SNIRF 1.1); subjects: 20; per-recording BIDS channel count: 32 channels (16 HbO `NIRSCWHBO` and 16 HbR `NIRSCWHBR`); sampling rate: 1.81 Hz; total duration: 3.426 h.
 - Task: `task-visualmerchandising` — viewing three types of fashion visual merchandising (fact-based, corrected-processing and creative), as described in the paper. The label comes from the paper, not from the source files, which store no task name or event timestamps.
-- Duration: the paper describes a 125-second session; the released recordings are longer (see `RecordingDuration` in each `*_nirs.json`). The source does not explain the difference.
-- Signal type: processed haemoglobin concentration changes (`NIRSCWHBO`, `NIRSCWHBR`); `channels.tsv` units are `n/a` because the source structs do not declare an explicit unit string.
+- Duration: the paper describes a 125-second session; the released recordings are longer (see `RecordingDuration` in each `*_nirs.json`). The released recordings last 604 to 626 seconds each (about 10 minutes). The source does not explain the difference.
+- Signal type: processed haemoglobin concentration changes (`NIRSCWHBO`, `NIRSCWHBR`); `channels.tsv` units are `n/a` because the source structs do not declare an explicit unit string. The magnitudes are compatible with mM, but the source does not confirm this.
 
 ## Participants
 
@@ -58,6 +58,11 @@ This study investigated consumers' responses to fashion visual merchandising (VM
 
 ## Known gaps
 
+- Condition timing: the release gives no stimulus onsets or condition order, so the paper's comparison of the three merchandising types cannot be repeated from these files alone.
+- Fashion involvement: the release does not say which participants belong to the high- or low-involvement group described in the paper.
+- Infinite values: `sub-13` holds 6 infinite samples, copied unchanged from the source file `Sub13.mat`. They are in the last three time points: channels `S3_D3 hbo` and `S3_D3 hbr` at samples 1131 and 1132 of 1133, and `S5_D5 hbo` and `S5_D5 hbr` at sample 1133. Crop or replace them before filtering. The other 19 recordings hold only finite values.
+- Amplitude outlier: the quality check in `code/qc/` flags `sub-13` because its typical signal standard deviation is much higher than in the other recordings (robust z = 5.22). All 20 recordings share the same channel layout.
+- First author's name: the data record gives "Hyoung-Sukh Kim" and the paper gives "Hyoung Suk Kim". `Authors` follows the data record.
 - Source file: PLOS figshare item 13486061 (https://plos.figshare.com/articles/dataset/13486061, CC BY 4.0), the S1 data file of the paper; SourceDatasets gives this URL.
 
 ## Source data, code and quality checks

@@ -63,6 +63,8 @@ def process(bp, cfg, steps):
     mne.set_log_level('ERROR')
     qc = {'file': os.path.relpath(str(bp.fpath), cfg['bids_root'])}
     raw = mne_bids.read_raw_bids(bp, verbose=False)
+    if set(raw.get_channel_types()) == {'misc'}:   # MNE-BIDS has no mapping for NIRSCWHBO/NIRSCWHBR
+        raw.set_channel_types({c: c.split()[-1] for c in raw.ch_names if c.split()[-1] in ('hbo', 'hbr')}, on_unit_change='ignore')
     raw.load_data()
     types = set(raw.get_channel_types())
     qc['input_types'] = sorted(types)

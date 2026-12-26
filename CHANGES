@@ -1,3 +1,11 @@
+1.0.19	2026-12-26
+  - README: documented six infinite samples in sub-13 (present in the source file), the sub-13 signal amplitude outlier, the undeclared concentration unit, the missing condition timing and involvement grouping, and the two spellings of the first author's name.
+  - code/processing/config.py: task corrected from unknown to visualmerchandising, so the script finds the recordings; fnirs_pipeline.py now keeps the HbO/HbR channel types, which MNE-BIDS reads as misc; code/processing/README now says which steps run on this haemoglobin release.
+  - code/: replaced personal contact addresses with a placeholder and removed a comment about unrelated datasets.
+  - derivatives/neuralreport/: regenerated the quality-control report.
+  - CHANGES: restored lines of versions 1.0.1 to 1.0.16 that a previous edit had dropped.
+  - No recording, channel or participant file changed.
+
 1.0.18	2026-12-25
   - Renamed task-unknown to task-visualmerchandising in 60 files (20 recordings) and set TaskName, following the task described in the paper.
   - Set Name to the title of the PLOS Figshare data record (10.1371/journal.pone.0241578.s001, version 1).
@@ -11,16 +19,20 @@
   - Unpacked in place and removed outer archive wrapper sourcedata/figshare_5249930/13486061/pone.0241578.s001.zip into 20 native MATLAB files (Sub1.mat..Sub20.mat under sourcedata/figshare_5249930/13486061/pone.0241578.s001/) so 100% of upstream source recordings are directly readable by the identifier screen.
   - Removed redundant identity crosswalk table sourcedata/participant_labels.tsv (BIDS labels sub-01..sub-20 directly correspond to Sub1..Sub20).
   - Confirmed SourceDatasets points to PLOS Figshare S1 dataset DOI 10.1371/journal.pone.0241578.s001 (https://plos.figshare.com/articles/dataset/13486061, Version 1, CC-BY-4.0) and wrote official NEMAR CC-BY-4.0 LICENSE.
+  - Replaced local workstation paths and internal tags in code/ and GeneratedBy, updated derivatives/neuralreport/ QC summary and sourcedata/paper/LICENSE.txt, and documented per-recording 32 BIDS channels at 1.81 Hz and full directory layout in README.
 
 1.0.15	2026-12-12
   - Removed 7 PLOS article figure TIFFs (pone.0241578.g001-g007.tif) and 3 paper result tables (Table 1-3.xls) from sourcedata/figshare_5249930/ (retaining 13486061/pone.0241578.s001.zip); no recording data changed.
+  - Updated Dataset DOI in README, sourcedata/README, and dataset_description.json SourceDatasets to 10.1371/journal.pone.0241578.s001 (https://plos.figshare.com/articles/dataset/13486061).
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14	2026-12-01
+  - Removed 4 document/image files flagged by the identifier screen (QC plots and/or paper PDF under code/qc/ or sourcedata/paper/); the paper remains cited by DOI. No recording data file changed.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
 
 1.0.13	2026-11-30
   - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/participant_labels.tsv (it said the mapping was not included). (no longer at that path after unpacking/cleanup)
+  - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
@@ -64,11 +76,14 @@
 
 1.0.2	2026-11-08
   - Paper/report match: code/paper_match/ (match.json: the match made against commit a96d4bc9cfbe; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1371_journal.pone.0241578.txt (CC-BY).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: ManufacturersModelName added to 20 sidecar files (descriptive fields stated by the paper); no value from the data changed.
 
 1.0.1	2026-11-05
+  - sourcedata/ added: the original release files exactly as downloaded (11 files, 13,145,387 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot c23d9f42a1, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
+  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
   - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest mM); hbr: unit as released, not stated (magnitudes suggest mM)); channel layout CONSISTENT, 1 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Name changed to "fNIRS of consumer responses to visual merchandising by fashion involvement (Kim et al. 2020)" (was "Is consumer neural response to visual merchandising types different depending on their fashion involvement? (fNIRS)").

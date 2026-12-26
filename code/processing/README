@@ -11,3 +11,7 @@ sci_threshold marked bad), TDDR motion correction, modified Beer-Lambert law (pp
 band-pass l_freq..h_freq, events from events.tsv, epochs (epochs_tmin..epochs_tmax, baseline) and evoked responses.
 Outputs go to derivatives/fnirs-pipeline/ (raw *_proc-haemo_raw.fif, *_epo.fif, *_ave.fif, *_qc.json, summary.json).
 config.py lists this dataset's tasks and event types; edit it (conditions, windows, filters) for a given analysis.
+
+For this dataset the files already hold HbO/HbR, so the optical density, scalp-coupling, TDDR and Beer-Lambert steps are
+skipped and only the band-pass filter runs. The release has no events, so no epochs or evoked responses are written.
+sub-13 holds 6 infinite samples in its last three time points (see the main README): crop them before filtering.
