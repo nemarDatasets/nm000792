@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The data set of 20 subjects’ hemodynamic responses occurred by different visual merchandising types.",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women who viewed three types of fashion visual merchandising (fact-based, corrected-processing and creative). It supplies oxygenated and deoxygenated haemoglobin concentration changes from 16 frontal source-detector pairs, recorded at 1.81 Hz with a continuous-wave system. The study investigated consumers' neural responses to fashion visual merchandising in relation to fashion involvement. This copy is a BIDS-NIRS (SNIRF) conversion of the public figshare release.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a DYNOT 232 system at wavelengths of 760 and 830 nm, sampled at 1.81 Hz, over 16 frontal source-detector pairs. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. The released MATLAB structs were converted to SNIRF 1.1 with values unchanged.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy women who viewed three types of fashion visual merchandising (fact-based, corrected-processing and creative). It was collected to examine consumers' neural responses to fashion visual merchandising from a neuroscientific perspective. The release holds processed oxygenated (HbO) and deoxygenated (HbR) haemoglobin concentration changes from 16 frontal source-detector pairs, converted to BIDS-NIRS (SNIRF).",
+  "methods_description": "Hemodynamic responses were recorded with a DYNOT 232 continuous-wave fNIRS system (wavelengths 760 and 830 nm) at 1.81 Hz over 16 frontal source-detector pairs. HbO and HbR concentration changes were computed with the modified Beer-Lambert law. Each recording lasts about 10 minutes.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,19 +20,21 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "visual merchandising"
-    },
-    {
-      "term": "consumer neuroscience"
     },
     {
       "term": "fashion involvement"
     },
     {
       "term": "hemodynamic response"
+    },
+    {
+      "term": "consumer neuroscience"
     }
   ],
   "related_identifiers": [
@@ -63,7 +65,7 @@
     "nirs"
   ],
   "sizes": [
-    "29.91 MB (53 files)"
+    "7.68 MB (21 files)"
   ],
   "formats": [
     ".html",
@@ -76,5 +78,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3c954449a86e149f69a041b2d25455209a9abf59a76df35e8dee5a9fe15ed859"
+  "source_hash": "04ef9c2e1e72465e165908c6c28f58dc0ae86652d3f54fdd0e1f09a88116db11"
 }
